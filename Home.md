@@ -17,3 +17,8 @@ makerbot
 Greg's wade extruder (not bowden, since [this article](http://wiki.e3d-online.com/wiki/E3D-v6_on_Prusa_i3) on e3D official site
 [Flexy-fixed Greg's Wade's Extruder](http://www.thingiverse.com/thing:1089085)
 
+## controller 
+* [Ramps 1.4](http://www.reprap.org/wiki/RAMPS_1.4)
+  [wiring](http://reprap.org/mediawiki/images/6/6d/Rampswire14.svg)
+* Arduino MEGA
+
