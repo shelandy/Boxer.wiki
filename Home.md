@@ -28,4 +28,4 @@ Greg's wade extruder (not bowden, since [this article](http://wiki.e3d-online.co
 ### motor
 
 #BOM
-[draft] (https://docs.google.com/spreadsheets)/d/1MoHHb6NIbdS85IeW5PSVKe2JFGZNx_BijbSfNta37jc/
+[draft] (https://docs.google.com/spreadsheets/d/1MoHHb6NIbdS85IeW5PSVKe2JFGZNx_BijbSfNta37jc/)
